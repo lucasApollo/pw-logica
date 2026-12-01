@@ -1,4 +1,13 @@
-def saudacao(nome):
-    print(f"Olá {nome}!!")
+def situacao(nota):
+    if nota >= 7:
+        return "Aprovado"
+    elif nota >= 5:
+        return "Recuperação"
+    else:
+        return "Reprovado"
 
-saudacao("DUDU")
+nome = input("Qual o seu nome? ")
+nota = float(input("Qual nota você tirou? "))
+
+print(f"O aluno {nome} tirou {nota} na prova")
+print(situacao(nota))
