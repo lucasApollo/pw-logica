@@ -1,13 +1,6 @@
-frase = input("Digite uma frase: ")
+def saudacao():
+    print("Olá")
+    print("Tudo bem?")
 
-palavra = frase.lower().split()
-contagem = {}
+saudacao()
 
-for palavra in palavra:
-    if palavra in contagem:
-        contagem[palavra] =+ 1
-    else:
-        contagem[palavra] = 1
-
-for palavra, quantidade in contagem.items():
-    print(f"{palavra}: {quantidade}")
