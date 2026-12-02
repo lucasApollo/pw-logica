@@ -1,6 +1,8 @@
-def aumento(sal1):
-    return sal1 * 0.15
+tempc = float(input("Temperatura em CELSIUS: "))
+tempf = float(input("Temperatura em FAHRENHEIT: "))
 
-sal1 = float(input("Digite seu salário: R$"))
+tempfc = (tempc * 1.8) + 32
+tempcf = (tempf - 32) / 1.8
 
-print(f"\nSeu novo salário é de R${aumento(sal1) + sal1:.2f}")
+print(f"\nCelsisu Para Fahrenheit = {tempfc}")
+print(f"Fahrenheit Para Celsisu = {tempcf}")
